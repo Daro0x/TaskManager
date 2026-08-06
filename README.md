@@ -2,6 +2,12 @@
 
 REST API for personal task management built with ASP.NET Core 9 and PostgreSQL.
 
+## 🚀 Live Demo
+
+API URL: https://taskmanager-production-6cc1.up.railway.app
+
+Documentation: https://taskmanager-production-6cc1.up.railway.app/scalar/v1
+
 ## Technologies
 
 - .NET 9
