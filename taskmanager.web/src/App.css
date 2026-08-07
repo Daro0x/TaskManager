@@ -1,0 +1,283 @@
+.app {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 40px;
+}
+
+/* Header */
+.header {
+    border-bottom: 1px solid #2d3748;
+    padding-bottom: 16px;
+    padding-top: 24px;
+    margin-bottom: 32px;
+}
+
+    .header h1 {
+        font-size: 24px;
+        font-weight: 600;
+        color: #63b3ed;
+        letter-spacing: 0.5px;
+    }
+
+.barra-busqueda {
+    margin-bottom: 24px;
+    display: flex;
+    gap: 12px;
+}
+
+    .barra-busqueda input {
+        flex: 1;
+        background-color: #1a202c;
+        border: 1px solid #2d3748;
+        border-radius: 6px;
+        padding: 10px 16px;
+        color: #e2e8f0;
+        font-size: 14px;
+        outline: none;
+        transition: border-color 0.2s;
+    }
+
+        .barra-busqueda input:focus {
+            border-color: #63b3ed;
+        }
+
+    .barra-busqueda select {
+        background-color: #1a202c;
+        border: 1px solid #2d3748;
+        border-radius: 6px;
+        padding: 10px 16px;
+        color: #e2e8f0;
+        font-size: 14px;
+        outline: none;
+        cursor: pointer;
+        transition: border-color 0.2s;
+    }
+
+        .barra-busqueda select:focus {
+            border-color: #63b3ed;
+        }
+
+/* Formulario */
+.formulario {
+    background-color: #1a202c;
+    border: 1px solid #2d3748;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 32px;
+}
+
+    .formulario h2 {
+        font-size: 16px;
+        font-weight: 600;
+        color: #a0aec0;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 16px;
+    }
+
+.formulario-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+    .campo label {
+        font-size: 12px;
+        color: #a0aec0;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    .campo input,
+    .campo select {
+        background-color: #2d3748;
+        border: 1px solid #4a5568;
+        border-radius: 6px;
+        padding: 10px 12px;
+        color: #e2e8f0;
+        font-size: 14px;
+        outline: none;
+        transition: border-color 0.2s;
+    }
+
+        .campo input:focus,
+        .campo select:focus {
+            border-color: #63b3ed;
+        }
+
+.boton-crear {
+    background-color: #2b6cb0;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+    .boton-crear:hover {
+        background-color: #2c5282;
+    }
+
+.boton-borrar {
+    background-color: transparent;
+    color: #fc8181;
+    border: 1px solid #fc8181;
+    border-radius: 6px;
+    padding: 4px 12px;
+    font-size: 12px;
+    cursor: pointer;
+    margin-top: 12px;
+    margin-left: 8px;
+    transition: all 0.2s;
+}
+
+    .boton-borrar:hover {
+        background-color: #fc8181;
+        color: #1a202c;
+    }
+
+/* Cards de tareas */
+.tareas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 16px;
+    align-items: start;
+}
+
+.tarea-card {
+    background-color: #1a202c;
+    border: 1px solid #2d3748;
+    border-radius: 8px;
+    padding: 20px;
+    transition: border-color 0.2s;
+}
+
+    .tarea-card:hover {
+        border-color: #63b3ed;
+    }
+
+.tarea-titulo {
+    font-size: 16px;
+    font-weight: 600;
+    color: #e2e8f0;
+    margin-bottom: 8px;
+}
+
+.tarea-comentario {
+    font-size: 14px;
+    color: #a0aec0;
+    margin-bottom: 12px;
+}
+
+.tarea-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+    .tarea-info span {
+        font-size: 12px;
+        color: #718096;
+    }
+
+        .tarea-info span strong {
+            color: #a0aec0;
+        }
+
+.ver-mas {
+    color: #63b3ed;
+    cursor: pointer;
+    font-size: 12px;
+    margin-left: 4px;
+}
+
+    .ver-mas:hover {
+        text-decoration: underline;
+    }
+
+.badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+.badge-completada {
+    background-color: #276749;
+    color: #9ae6b4;
+}
+
+.badge-pendiente {
+    background-color: #744210;
+    color: #fbd38d;
+}
+
+.boton-editar {
+    background-color: transparent;
+    color: #63b3ed;
+    border: 1px solid #63b3ed;
+    border-radius: 6px;
+    padding: 4px 12px;
+    font-size: 12px;
+    cursor: pointer;
+    margin-top: 12px;
+    margin-left: 8px;
+    transition: all 0.2s;
+}
+
+    .boton-editar:hover {
+        background-color: #63b3ed;
+        color: #1a202c;
+    }
+
+.edicion-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.edicion-botones {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+    .app {
+        padding: 16px;
+    }
+
+    .formulario-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tareas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .barra-busqueda {
+        flex-direction: column;
+    }
+
+        .barra-busqueda input,
+        .barra-busqueda select {
+            width: 100%;
+        }
+
+    .header h1 {
+        font-size: 20px;
+    }
+}
